@@ -23,14 +23,21 @@ I have started learning Python programming. This repository contains my daily pr
 ## Repository Structure
 
 ```text
-Python-Learning/
+PYTHON-LEARNING/
 │
-├── Day-01/
-├── Day-02/
-├── Day-03/
-├── Practice-Programs/
-├── Assignments/
-└── README.md
+├── 01-Python-Basics/
+├── 02-Conditional-Statements/
+├── 03-Loops/
+├── 04-Patterns/
+├── 05-Strings/
+├── 06-Lists/
+├── 07-Tuples-Sets-Dictionaries/
+├── 08-Functions/
+├── 09-OOP/
+├── 10-File-Handling/
+├── 11-Exception-Handling/
+├── 12-Advanced-Python/
+└── 13-Python-Projects/
 ```
 
 ## My Goal
